@@ -1,0 +1,7 @@
+name: hetzner-k3s
+description: k3s cluster on Hetzner Cloud with private networking and NAT gateway
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
